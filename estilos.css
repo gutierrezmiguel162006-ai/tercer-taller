@@ -1,0 +1,193 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+
+header{
+    background-color: #6161f8;
+    border: rgb(0, 0, 0) solid 5px;
+
+
+   
+}
+   
+
+.contenedor{
+    max-width: 600%;
+    margin: 60px;
+    background-color: #f4e2a2;
+    padding: 400%;
+}
+
+.img-comida {
+    float: left;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    
+}
+
+h2 {
+    font-size: 28px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+
+.logo{
+    text-align: center;
+    padding: 20px;
+}
+
+.logo img{
+    width: 120px;
+}
+
+
+.banner img{
+    width: 1200px;
+    height: 400px;
+    object-fit: cover;
+    border: rgb(0, 0, 0) solid 5px;
+
+}
+
+
+.contenedor{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+.video iframe{
+    width: 700px;
+    height: 310px;
+    border: rgb(0, 0, 0) solid 5px;
+    border-radius: 20px;
+}
+
+.texto {
+    font-size: larger;
+    background-color: #fdcf27;
+    padding: 30px;
+    border-radius: 10px;
+    width: 1150px;
+    text-align: center;
+    border: rgb(0, 0, 0) solid 5px;
+}
+
+.texto button{
+    background-color: #e74c3c;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+
+.receta{
+    background-color: #f4e2a2;
+    text-align: left;
+    margin: 50px ;
+    display: flex;
+}
+
+.receta img{
+
+    width: 320px;
+    height: 320px;
+    display: block;
+    margin:  20px auto;
+    
+}
+
+.img {
+    padding: 15px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+ .receta button{
+    background-color: #f50000;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+
+aside {
+    font-size: 20px;
+}
+
+.widht{
+    font-size: 600px;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    margin:  0 40px;
+}
+
+
+
+footer {
+    background-color: #9494ff;
+    text-align: center;
+    padding: 40px;
+    border: rgb(0, 0, 0) solid 5px;
+}
+
+main{
+    background-color: #f4e2a2;
+    padding: 70px;
+   text-align: center;
+}
+
+hr{
+    border: 20px solid   #f4e2a2;
+}
+
+.padding{
+    padding: 20px;
+}
+
+border-radius{
+    border-radius: 40px;
+}
+.boton{
+    background-color: #e74c3c;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+@media (max-width: 900px) {
+    .contenedor{
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+}
+
+summary .boton {
+    background-color: #e74c3c;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+    
+
